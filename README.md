@@ -1,8 +1,6 @@
-## Hello There 👋 Welcome to My GitHub Repositories
+## Hi, I’m Aldino 👋
 
-**Let Me Introduce My Self**
-
-My name is **Aldino Kemal Adi Gumawang**, here in my github repositories you can find some repositories that may be useful for the others. My repositories is mainly related with my hobby or current works as Software Engineer.
+I’m Aldino Kemal Adi Gumawang, a software engineer based in Yogyakarta, Indonesia. I build open-source tools for developers who work with WhatsApp, from Go and PHP SDKs to an n8n node for automating messages. You’ll also find side projects here that started with something I wanted to try.
 
 ### ❤️ Support my open-source work
 
